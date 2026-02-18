@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 
 const Hero = () => {
   return (
-    <div className="w-full h-[930px] flex flex-col justify-center items-center gap-1 -mt-4">
+    <div className="w-full h-[86%] flex flex-col justify-center items-center gap-1 -mt-4">
       {/* NAME */}
       <motion.div
         className="w-full flex flex-row justify-center items-center gap-4 mb-3"

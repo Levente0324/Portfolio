@@ -6,14 +6,14 @@ import { motion } from "framer-motion";
 const Stack = () => {
   return (
     <motion.div
-      className="w-full h-[410px]"
+      className="w-full h-fit mt-4"
       initial={{ y: 100, opacity: 0 }}
       whileInView={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.3, ease: "easeInOut" }}
       viewport={{ once: true }}
     >
       {/* TECH STACK */}
-      <div className="w-full h-96 px-24 py-8">
+      <div className="w-full h-fit px-24 py-8">
         <h1 className="text-violet-400 text-6xl font-semibold">
           //MY TECH STACK
         </h1>

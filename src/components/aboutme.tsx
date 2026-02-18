@@ -7,14 +7,14 @@ const About = () => {
   return (
     <motion.div
       id="aboutme-section"
-      className="w-full h-[400px] border-t border-[#3e4138]"
+      className="w-full h-fit border-t border-[#3e4138]"
       initial={{ y: 30, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.3, ease: "easeInOut", delay: 0.5 }}
     >
       {/* SOCIALS */}
       <div className="w-full h-16 flex justify-center items-center">
-        <div className="w-52 h-12 px-2 py-2 border rounded-full border-[#3e4138] mt-2 flex flex-row justify-between items-center">
+        <div className="w-56 h-12 px-2 py-2 border rounded-full border-[#3e4138] mt-2 flex flex-row justify-between items-center">
           <div className="w-10 h-10 bg-[#FFFFE3] rounded-full flex justify-center items-center hover:scale-125 transition-all duration-200">
             <a href="https://x.com/LeventeDukay" target="blank">
               <img src="/x.png" className="w-9 h-9" />
@@ -40,7 +40,7 @@ const About = () => {
           </div>
         </div>
       </div>
-      <div className="w-full h-72 px-24 mt-8 flex flex-col justify-start items-start">
+      <div className="w-full h-fit px-24 mt-8 flex flex-col justify-start items-start">
         <div>
           <h1 className="text-violet-400 text-6xl font-semibold">//ABOUT ME</h1>
         </div>

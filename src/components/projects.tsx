@@ -8,7 +8,7 @@ const Projects = () => {
   return (
     <motion.div
       id="projects-section"
-      className="w-full h-[760px] px-24"
+      className="w-full h-fit px-24 mt-16"
       initial={{ y: 100, opacity: 0 }}
       whileInView={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.3, ease: "easeInOut" }}
@@ -48,17 +48,17 @@ const Projects = () => {
         </a>
         {/* 2. PROJECT */}
         <a
-          href="https://github.com/Levente0324/WeatherApp.git"
+          href="https://github.com/Levente0324/BurnBot-AI.git"
           target="blank"
           className="group"
         >
           <div className="w-full h-44 border-y border-[#3e4138] flex flex-row justify-between items-center px-24">
             <div>
               <h1 className="text-[#FFFFE3] text-3xl font-semibold group-hover:text-cyan-300 group-hover:ml-12 transition-all duration-300 ease-in-out">
-                Weather App
+                BurnBot AI
               </h1>
               <h1 className="text-gray-300 text-base group-hover:ml-12 transition-all duration-200 ease-in-out">
-                2024
+                2026
               </h1>
             </div>
             <div>
@@ -66,24 +66,24 @@ const Projects = () => {
                 UI/UX Design & Development
               </h1>
               <h1 className="text-gray-300 text-base group-hover:mr-12 transition-all duration-300 ease-in-out">
-                Vite
+                Vite, NodeJS, Supabase, Stripe
               </h1>
             </div>
           </div>
         </a>
         {/* 3. PROJECT */}
         <a
-          href="https://github.com/Levente0324/Next-Supabase-Prisma-Blog.git"
+          href="https://github.com/Levente0324/TanarHub.git"
           target="blank"
           className="group"
         >
           <div className="w-full h-44 border-y border-[#3e4138] flex flex-row justify-between items-center px-24">
             <div>
               <h1 className="text-[#FFFFE3] text-3xl font-semibold group-hover:text-cyan-300 group-hover:ml-12 transition-all duration-300 ease-in-out">
-                Blog Project
+                TanarHub
               </h1>
               <h1 className="text-gray-300 text-base group-hover:ml-12 transition-all duration-200 ease-in-out">
-                2024
+                2026
               </h1>
             </div>
             <div>
@@ -91,7 +91,32 @@ const Projects = () => {
                 UI/UX Design & Development
               </h1>
               <h1 className="text-gray-300 text-base group-hover:mr-12 transition-all duration-300 ease-in-out">
-                NextJS, Prisma, Supabase, Tailwind
+                NextJS, Supabase, Stripe
+              </h1>
+            </div>
+          </div>
+        </a>
+        {/* 4. PROJECT */}
+        <a
+          href="https://github.com/Levente0324/README-Library.git"
+          target="blank"
+          className="group"
+        >
+          <div className="w-full h-44 border-y border-[#3e4138] flex flex-row justify-between items-center px-24">
+            <div>
+              <h1 className="text-[#FFFFE3] text-3xl font-semibold group-hover:text-cyan-300 group-hover:ml-12 transition-all duration-300 ease-in-out">
+                README Library
+              </h1>
+              <h1 className="text-gray-300 text-base group-hover:ml-12 transition-all duration-200 ease-in-out">
+                2026
+              </h1>
+            </div>
+            <div>
+              <h1 className="text-[#FFFFE3] text-xl group-hover:mr-12 transition-all duration-300 ease-in-out">
+                UI/UX Design & Development
+              </h1>
+              <h1 className="text-gray-300 text-base group-hover:mr-12 transition-all duration-300 ease-in-out">
+                NextJS, Tailwind
               </h1>
             </div>
           </div>
