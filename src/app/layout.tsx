@@ -13,7 +13,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="bg-[#0E100F] font-hanken scroll-smooth overflow-x-hidden">
+      <body className="bg-[#0E100F] font-inter scroll-smooth overflow-x-hidden">
         {children}
       </body>
     </html>

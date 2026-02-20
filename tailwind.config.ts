@@ -7,7 +7,7 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        hanken: "Hanken Grotesk",
+        inter: ["Inter", "sans-serif"],
       },
     },
     plugins: [],

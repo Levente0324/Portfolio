@@ -3,64 +3,87 @@
 import React from "react";
 import { motion } from "framer-motion";
 
-const About = () => {
-  return (
-    <motion.div
-      id="aboutme-section"
-      className="w-full h-fit border-t border-[#3e4138]"
-      initial={{ y: 30, opacity: 0 }}
-      animate={{ y: 0, opacity: 1 }}
-      transition={{ duration: 0.3, ease: "easeInOut", delay: 0.5 }}
-    >
-      {/* SOCIALS */}
-      <div className="w-full h-16 flex justify-center items-center">
-        <div className="w-56 h-12 px-2 py-2 border rounded-full border-[#3e4138] mt-2 flex flex-row justify-between items-center">
-          <div className="w-10 h-10 bg-[#FFFFE3] rounded-full flex justify-center items-center hover:scale-125 transition-all duration-200">
-            <a href="https://x.com/LeventeDukay" target="blank">
-              <img src="/x.png" className="w-9 h-9" />
+const About = () => (
+  <motion.div
+    id="aboutme-section"
+    className="w-full h-fit border-t border-white/[0.05]"
+    style={{ background: "transparent" }}
+    initial={{ y: 40, opacity: 0 }}
+    whileInView={{ y: 0, opacity: 1 }}
+    transition={{ duration: 0.5, ease: "easeOut" }}
+    viewport={{ once: true }}
+  >
+    {/* SOCIALS */}
+    <div className="w-full h-16 flex justify-center items-center">
+      <div className="h-12 px-2 py-2 border rounded-full border-white/10 mt-3 flex flex-row justify-between items-center gap-3 glass-panel">
+        {[
+          {
+            href: "https://x.com/LeventeDukay",
+            src: "/x.png",
+            size: "w-9 h-9",
+          },
+          {
+            href: "https://github.com/Levente0324",
+            src: "/github-black.png",
+            size: "w-8 h-8",
+          },
+          {
+            href: "https://www.linkedin.com/in/levente-dukay-732050333/",
+            src: "/linkdin.png",
+            size: "w-6 h-6",
+          },
+          {
+            href: "https://www.instagram.com/leventedukay/",
+            src: "/insta.png",
+            size: "w-8 h-8",
+          },
+        ].map(({ href, src, size }) => (
+          <div
+            key={href}
+            className="w-10 h-10 bg-[#FFFFE3] rounded-full flex justify-center items-center hover:scale-125 transition-all duration-200"
+          >
+            <a href={href} target="_blank" rel="noreferrer">
+              <img src={src} className={size} />
             </a>
           </div>
-          <div className="w-10 h-10 bg-[#FFFFE3] rounded-full flex justify-center items-center hover:scale-125 transition-all duration-200">
-            <a href="https://github.com/Levente0324" target="blank">
-              <img src="/github-black.png" className="w-8 h-8" />
-            </a>
-          </div>
-          <div className="w-10 h-10 bg-[#FFFFE3] rounded-full flex justify-center items-center hover:scale-125 transition-all duration-200">
-            <a
-              href="https://www.linkedin.com/in/levente-dukay-732050333/"
-              target="blank"
-            >
-              <img src="/linkdin.png" className="w-6 h-6" />
-            </a>
-          </div>
-          <div className="w-10 h-10 bg-[#FFFFE3] rounded-full flex justify-center items-center hover:scale-125 transition-all duration-200">
-            <a href="https://www.instagram.com/leventedukay/" target="blank">
-              <img src="/insta.png" className="w-8 h-8" />
-            </a>
-          </div>
-        </div>
+        ))}
       </div>
-      <div className="w-full h-fit px-24 mt-8 flex flex-col justify-start items-start">
-        <div>
-          <h1 className="text-violet-400 text-6xl font-semibold">//ABOUT ME</h1>
-        </div>
-        <div className="w-[70%] mt-6 pt-4 pb-4 ml-12 pl-8 pr-24 corner-borders">
-          <h1 className="text-[#FFFFE3] text-2xl">
-            I’m a{" "}
-            <a className="text-[#FF8709]">20-year-old university student</a>{" "}
-            based in Hungary. I have been studying web development and design
-            for 5+ years, alongside a growing interest in software engineering.
-            I’m actively looking for opportunities to grow and apply my skills
-            in real-world projects. While I don’t have industry experience yet,
-            I bring <a className="text-yellow-400">strong motivation</a>, a
-            <a className="text-cyan-300"> passion for learning</a>, <br /> and
-            the ability to <a className="text-violet-400">quickly adapt</a> to
-            new tools and challenges.
-          </h1>
-        </div>
+    </div>
+
+    <div className="w-full h-fit px-6 md:px-16 lg:px-24 mt-10 pb-16">
+      <h1 className="text-violet-400 text-4xl md:text-6xl font-semibold mb-8">
+        //ABOUT ME
+      </h1>
+
+      {/* Glass panel wrapping the about text */}
+      <div className="glass-panel glass-panel-hover rounded-2xl p-8 md:p-10 w-full md:w-[85%] lg:w-[72%] corner-borders">
+        <p className="text-[#FFFFE3]/85 text-lg md:text-2xl leading-relaxed">
+          I'm a{" "}
+          <span className="text-[#FF8709] font-semibold">
+            20-year-old university student
+          </span>{" "}
+          based in Hungary. I have been studying web development and design for
+          5+ years, alongside a growing interest in software engineering. I'm
+          actively looking for opportunities to grow and apply my skills in
+          real-world projects. While I don't have industry experience yet, I
+          bring{" "}
+          <span className="text-yellow-400 font-semibold">
+            strong motivation
+          </span>
+          , a
+          <span className="text-cyan-300 font-semibold">
+            {" "}
+            passion for learning
+          </span>
+          , and the ability to{" "}
+          <span className="text-violet-400 font-semibold">
+            quickly adapt
+          </span>{" "}
+          to new tools and challenges.
+        </p>
       </div>
-    </motion.div>
-  );
-};
+    </div>
+  </motion.div>
+);
 
 export default About;
